@@ -1,0 +1,58 @@
+<svg width="800" height="800" viewBox="0 0 800 800" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background Glow -->
+  <defs>
+    <radialGradient id="green_glow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(400 400) rotate(90) scale(400)">
+      <stop stop-color="#39FF8F" stop-opacity="0.1"/>
+      <stop offset="1" stop-color="#07090D" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="bridge_grad" x1="200" y1="400" x2="600" y2="400" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#165934"/>
+      <stop offset="0.5" stop-color="#39FF8F"/>
+      <stop offset="1" stop-color="#165934"/>
+    </linearGradient>
+    <filter id="blur_glow" x="-20%" y="-20%" width="140%" height="140%" filterUnits="userSpaceOnUse">
+      <feGaussianBlur stdDeviation="15" result="blur"/>
+    </filter>
+  </defs>
+
+  <rect width="800" height="800" fill="#07090D"/>
+  <circle cx="400" cy="400" r="400" fill="url(#green_glow)"/>
+
+  <!-- Grid lines -->
+  <g stroke="rgba(57, 255, 143, 0.05)" stroke-width="1">
+    <path d="M0 100H800M0 200H800M0 300H800M0 400H800M0 500H800M0 600H800M0 700H800"/>
+    <path d="M100 0V800M200 0V800M300 0V800M400 0V800M500 0V800M600 0V800M700 0V800"/>
+  </g>
+
+  <!-- Flowing Waves (Human Behavior) -->
+  <g opacity="0.6" filter="url(#blur_glow)">
+    <path d="M50 450C150 450 200 350 300 350C400 350 450 450 550 450" stroke="#39FF8F" stroke-width="2" fill="none"/>
+    <path d="M50 480C150 480 200 380 300 380C400 380 450 480 550 480" stroke="#165934" stroke-width="1" fill="none"/>
+    <path d="M50 420C150 420 200 320 300 320C400 320 450 420 550 420" stroke="#39FF8F" stroke-opacity="0.3" stroke-width="4" fill="none"/>
+  </g>
+
+  <!-- The Bridge (Design Logic) -->
+  <g stroke="url(#bridge_grad)" stroke-width="2" fill="none">
+    <path d="M300 400C300 350 500 350 500 400H300Z" fill="rgba(57, 255, 143, 0.05)"/>
+    <path d="M300 400L350 350L450 350L500 400"/>
+    <path d="M300 400H500"/>
+    <!-- Truss structures -->
+    <path d="M350 350V400M400 350V400M450 350V400"/>
+    <path d="M300 400L350 350L400 400L450 350L500 400"/>
+  </g>
+
+  <!-- Logic Nodes -->
+  <circle cx="300" cy="400" r="4" fill="#39FF8F"/>
+  <circle cx="500" cy="400" r="4" fill="#39FF8F"/>
+  <circle cx="350" cy="350" r="3" fill="#39FF8F"/>
+  <circle cx="450" cy="350" r="3" fill="#39FF8F"/>
+
+  <!-- Text Labels (Stylized) -->
+  <text x="50" y="440" fill="#39FF8F" font-family="monospace" font-size="10" opacity="0.8">HUMAN BEHAVIOR</text>
+  <text x="600" y="400" fill="#39FF8F" font-family="monospace" font-size="10" opacity="0.8">DESIGN LOGIC</text>
+  
+  <!-- Floating UI Cards (Simplified) -->
+  <rect x="620" y="320" width="80" height="50" rx="4" stroke="#39FF8F" stroke-opacity="0.2" fill="rgba(57, 255, 143, 0.05)"/>
+  <rect x="630" y="335" width="40" height="2" fill="#39FF8F" fill-opacity="0.3"/>
+  <rect x="630" y="342" width="60" height="2" fill="#39FF8F" fill-opacity="0.3"/>
+</svg>
